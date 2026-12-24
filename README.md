@@ -1,5 +1,11 @@
 # e87-badge-firmware
 
+> [!CAUTION]
+> **Do not flash this firmware. It can brick your badge.**
+> **Development is paused.** There is no announced timeline for a fix or for development to resume.
+> The badge used for this fork has no wired recovery, so a failed firmware image can leave it permanently unusable.
+> Build results and hardware checks documented below are historical and do not establish that the current firmware is safe to install.
+
 > **Fork of [ElectronicCats/jieli-ble-badge-research](https://github.com/ElectronicCats/jieli-ble-badge-research).**
 > **Fork branches.** `main` mirrors upstream ElectronicCats. `dev` is the working
 > firmware branch (everything below). New work goes in `feat/*` / `fix/*` branches cut
